@@ -1,0 +1,178 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.parentCont{
+    height: 100vh;
+    width: 100vw;
+    /* background-color: rgb(112, 119, 153); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+  
+
+}
+.bossCont{
+    height: 90%;
+    width: 90%;
+    /* background-color: red; */
+
+}
+.inputCont{
+    height: 10%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    padding-left: 2%;
+}
+.worldImagBox{
+    /* height: 90%; */
+    width: 100%;
+    height: 70%;
+    /* background-color: rgb(151, 126, 126); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.worldImagBox img{
+   /* width: 30%; */
+   height: 70%;
+   /* background-color: red; */
+   /* object-fit: contain; */
+   /* padding-bottom: 5%; */
+   transition-duration: 0.5s;
+}
+.worldImagBox img:hover{
+      filter: drop-shadow(0 1px 0px rgba(0,0,0,0.4));
+}
+input {
+    width: 90%;
+    height: 50%;
+    padding: 12px 14px;
+    font-size: 16px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;   /* <-- Rounded */
+    outline: none;
+    transition: 0.3s;
+
+}
+.inputCont span{
+    background-color: rgb(224, 15, 15);
+    display: inline-flex;
+    align-items: center;
+
+    height: 50%;
+    padding-left: 1%;
+    padding-right: 1%;
+    margin-left: 2%;
+ 
+
+    /* text-align: center; */
+
+    /* width: 10%; */
+
+    background: #faf8f8;
+    color: #a39d9d;
+    padding: 12px 20px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.inputCont span:hover{
+    background: #e8e8e8;
+}
+.inputCont span:active{
+        background: #dcdcdc;
+}
+#searchBtn{
+    background-color: transparent;
+    border: 0;
+    color: rgb(62, 63, 63);
+}
+
+.outPuts{
+    height: 90%;
+    /* width: 100%; */
+    /* background-color: blue; */
+    display: none;
+}
+.FlageBox{
+    height: 100%;
+    width: 40%;
+    /* background-color: blueviolet; */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.FlageBox img{
+    display: flex;
+    justify-content: center;
+    width: 70%;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.4));
+    transition-duration: 0.5s;
+}
+.FlageBox img:hover{
+     filter: drop-shadow(0 4px 8px rgba(0,2,0,0.6));
+}
+.infoBox{
+    /* height: 100%; */
+    width: 60%;
+    /* background-color: rgb(22, 230, 102); */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.infoBox h1{
+     font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  height: 10%;
+  width: 100%;
+  
+}
+
+.infoBox h4{
+    display: inline;
+
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+
+}
+.infoBox span{
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.infoBox .a{
+    width: 90%;
+    padding-top: 2%;
+    /* background-color: chartreuse; */
+}
+.language span{
+    /* word-break: break-all; */
+
+  white-space: normal;  
+  word-break: normal;       
+  overflow-wrap: normal;    
+  hyphens: none;           
+  overflow-x: auto;
+
+}
+.borderCountries span{
+   word-break:break-all; 
+}
+.timeZone span{
+     word-break: break-all;
+}
+.maps a{
+    text-decoration: none;
+    color: #474343;
+}
